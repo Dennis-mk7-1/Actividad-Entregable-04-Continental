@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Virtual</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+   <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+  <div class="container-fluid">
+    <!-- Logo -->
+    <a class="navbar-brand fs-3" href="index.html">Tienda-Feliz</a>
+    <!-- Botón colapsable Bootstrap -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <!-- Contenido menú -->
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="info.html">Info</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Ver productos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link position-relative" href="cart.html">
+            Carro
+            <span id="cart-count"
+                  class="badge bg-light text-primary ms-1"
+                  style="font-size: 1rem;">
+              0
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="products">
+    <h1 class="heading">ÚLTIMOS PRODUCTOS, BUEN PRECIO</h1>
+    <div class="box-container">
+
+        <!-- Cada producto debe incluir data-atributos -->
+        <div class="card" style="width: 18rem;">
+            <img src="images/food-1.png" class="card-img-top" alt="Hamburguesa">
+            <div class="card-body text-center">
+                <h5 class="card-title">Hamburguesa</h5>
+                <p class="card-text fs-4 fw-bold">$10.5</p>
+                <button class="btn btn-primary add-to-cart"
+                    data-name="Hamburguesa"
+                    data-price="10.5"
+                    data-img="images/food-1.png">
+                    Añadir al carro
+                </button>
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+            <img src="images/food-2.png" class="card-img-top" alt="Pizza">
+            <div class="card-body text-center">
+                <h5 class="card-title">Pizza</h5>
+                <p class="card-text fs-4 fw-bold">$17.9</p>
+                <button class="btn btn-primary add-to-cart"
+                    data-name="Pizza"
+                    data-price="17.9"
+                    data-img="images/food-2.png">
+                    Añadir al carro
+                </button>
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+            <img src="images/food-3.png" class="card-img-top" alt="Sandwich">
+            <div class="card-body text-center">
+                <h5 class="card-title">Sandwich</h5>
+                <p class="card-text fs-4 fw-bold">$5.90</p>
+                <button class="btn btn-primary add-to-cart"
+                    data-name="Sandwich"
+                    data-price="5.90"
+                    data-img="images/food-3.png">
+                    Añadir al carro
+                </button>
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+            <img src="images/food-4.png" class="card-img-top" alt="Emparedado">
+            <div class="card-body text-center">
+                <h5 class="card-title">Emparedado</h5>
+                <p class="card-text fs-4 fw-bold">$5.50</p>
+                <button class="btn btn-primary add-to-cart"
+                    data-name="Emparedado"
+                    data-price="5.50"
+                    data-img="images/food-4.png">
+                    Añadir al carro
+                </button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/food-5.png" class="card-img-top" alt="Soda CooCoo">
+            <div class="card-body text-center">
+                <h5 class="card-title">Soda CooCoo</h5>
+                <p class="card-text fs-4 fw-bold">$7.00</p>
+                <button class="btn btn-primary add-to-cart"
+                    data-name="Soda CooCoo"
+                    data-price="7.00"
+                    data-img="images/food-5.png">
+                    Añadir al carro
+                </button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/food-6.png" class="card-img-top" alt="Papas Fritas">
+            <div class="card-body text-center">
+                <h5 class="card-title">Papas Fritas</h5>
+                <p class="card-text fs-4 fw-bold">$6.90</p>
+                <button class="btn btn-primary add-to-cart"
+                    data-name="Papas Fritas"
+                    data-price="6.90"
+                    data-img="images/food-6.png">
+                    Añadir al carro
+                </button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/food-7.png" class="card-img-top" alt="Happy meal">
+            <div class="card-body text-center">
+                <h5 class="card-title">Happy meal</h5>
+                <p class="card-text fs-4 fw-bold">$14.00</p>
+                <button class="btn btn-primary add-to-cart"
+                    data-name="Happy meal"
+                    data-price="14.00"
+                    data-img="images/food-7.png">
+                    Añadir al carro
+                </button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/food-8.png" class="card-img-top" alt="MilkShake">
+            <div class="card-body text-center">
+                <h5 class="card-title">MilkShake</h5>
+                <p class="card-text fs-4 fw-bold">$10.5</p>
+                <button class="btn btn-primary add-to-cart"
+                    data-name="MilkShake"
+                    data-price="10.5"
+                    data-img="images/food-8.png">
+                    Añadir al carro
+                </button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/food-9.png" class="card-img-top" alt="Inka Kola">
+            <div class="card-body text-center">
+                <h5 class="card-title">Inka Kola</h5>
+                <p class="card-text fs-4 fw-bold">$7.90</p>
+                <button class="btn btn-primary add-to-cart"
+                    data-name="Inka Kola"
+                    data-price="7.90"
+                    data-img="images/food-9.png">
+                    Añadir al carro
+                </button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="images/food-10.png" class="card-img-top" alt="Cake">
+            <div class="card-body text-center">
+                <h5 class="card-title">Cake</h5>
+                <p class="card-text fs-4 fw-bold">$10.90</p>
+                <button class="btn btn-primary add-to-cart"
+                    data-name="Cake"
+                    data-price="10.90"
+                    data-img="images/food-10.png">
+                    Añadir al carro
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script src="js/cart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

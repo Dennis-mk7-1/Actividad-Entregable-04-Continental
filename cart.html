@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Carrito de Compras</title>
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+   <link rel="stylesheet" href="css/style.css">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+  <div class="container-fluid">
+    <!-- Logo -->
+    <a class="navbar-brand fs-3" href="index.html">Tienda-Feliz</a>
+    <!-- Botón colapsable Bootstrap -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <!-- Contenido menú -->
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+         <li class="nav-item">
+          <a class="nav-link" href="info.html">Info</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Ver productos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link position-relative" href="cart.html">
+            Carro
+            <span id="cart-count"
+                  class="badge bg-light text-primary ms-1"
+                  style="font-size: 1rem;">
+              0
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="shopping-cart container my-5">
+
+  <h1 class="text-center mb-4">CARRITO DE COMPRAS</h1>
+
+  <!-- Tabla responsive -->
+  <div class="table-responsive">
+    <table class="table table-striped table-bordered align-middle text-center">
+      <thead class="table-primary">
+        <tr>
+          <th scope="col">Imagen</th>
+          <th scope="col">Nombre</th>
+          <th scope="col">Precio</th>
+          <th scope="col">Cantidad</th>
+          <th scope="col">Total</th>
+          <th scope="col">Acción</th>
+        </tr>
+      </thead>
+
+      <tbody id="cart-table-body">
+      </tbody>
+    </table>
+  </div>
+
+  <div class="text-end mt-4">
+    <button id="checkout-btn" class="btn btn-success">
+      Procesar pago
+    </button>
+  </div>
+
+</section>
+
+<!-- CHECKIN-->
+<div class="order-message-container container my-5" id="checkout-box" style="display:none;">
+  <div class="alert alert-success p-4 text-center">
+    <h3 class="mb-3">¡Gracias por su compra!</h3>
+    <div class="order-detail" id="checkout-details"></div>
+  </div>
+</div>
+
+<div class="container text-end">
+  <button id="clear-btn" class="btn btn-danger">
+    Limpiar
+  </button>
+</div>
+
+<script src="js/cart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

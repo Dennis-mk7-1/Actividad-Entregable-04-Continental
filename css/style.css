@@ -1,0 +1,204 @@
+:root{
+   --blue:#2980b9;
+   --red:tomato;
+   --orange:orange;
+   --black:#333;
+   --white:#fff;
+   --bg-color:#eee;
+   --dark-bg:rgba(0,0,0,.7);
+   --box-shadow:0 .5rem 1rem rgba(0,0,0,.1);
+   --border:.1rem solid #999;
+}
+
+*{
+   font-family: 'Poppins', sans-serif;
+   margin:0; padding:0;
+   box-sizing: border-box;
+   outline: none; border:none;
+   text-decoration: none;
+   text-transform: capitalize;
+}
+
+/*header nav*/
+.nav-item{
+   margin-left: 2rem;
+   font-size: 1.5rem;
+   color:var(--white);
+}
+.nav-item a:hover{
+   color:yellow;
+}
+/*Body*/
+.products .heading {
+    margin-top: 14px;
+    text-align: center;
+    border-radius: .5rem;
+}
+/* CONTENEDOR FLEXIBLE DE PRODUCTOS */
+.products .box-container {
+    display: flex;
+    flex-wrap: wrap;        /* permite que bajen cuando no hay espacio */
+    gap: 1.5rem;            /* separación entre cajas */
+    justify-content: center;
+    padding: 1rem;
+}
+/* CADA PRODUCTO */
+.products .box-container .box {
+    text-align: center;
+    padding: 2rem;
+    width: 28rem;           /* tamaño fijo/moderado para que se alineen bien */
+    box-shadow: var(--box-shadow);
+    border: var(--border);
+    border-radius: 1rem;
+    background: #fff;
+}
+
+.products .box-container .card{
+   box-shadow: var(--box-shadow);
+    border: var(--border);
+}
+
+/* Efecto hover */
+.products .box-container .card .add-to-cart:hover {
+    background-color: var(--bg-color);     /* azul más intenso */
+    transform: scale(1.03);        /* pequeño zoom */
+    color: var(--black);
+}
+
+
+#container{
+   margin:0 auto;
+
+}
+.shopping-cart .heading{
+   margin-top: 14px;
+    text-align: center;
+    border-radius: .5rem;
+    padding: 30px;
+}
+
+.shopping-cart table{
+   text-align: center;
+   width: 100%;
+}
+
+.shopping-cart table thead th{
+   padding:1.5rem;
+   font-size: 2rem;
+   color:var(--white);
+   background-color: var(--black);
+}
+
+.shopping-cart table tr td{
+   border-bottom: var(--border);
+   padding:1.5rem;
+   font-size: 2rem;
+   color:var(--black);
+}
+
+.shopping-cart table input[type="number"]{
+   border: var(--border);
+   padding:1rem 2rem;
+   font-size: 2rem;
+   color:var(--black);
+   width: 10rem;
+}
+
+.shopping-cart table input[type="submit"]{
+   padding:.5rem 1.5rem;
+   cursor: pointer;
+   font-size: 2rem;
+   background-color: var(--orange);
+   color:var(--white);
+   transition: 0.3s ease;
+   border-radius: 0.3rem; 
+}
+.table-bottom .option-btn{
+   padding:.5rem 1.5rem;
+   cursor: pointer;
+   font-size: 2rem;
+   background-color: var(--orange);
+   color:var(--white);
+   transition: 0.3s ease;         
+    width: 150px;                   
+    margin-top: 10px;
+    border-radius: 0.3rem;
+}
+.table-bottom .option-btn:hover{
+   background-color: var(--black);
+}
+
+.shopping-cart table input[type="submit"]:hover{
+   background-color: var(--black);
+}
+
+.shopping-cart table .table-bottom{
+   background-color: var(--bg-color);
+}
+
+.shopping-cart .checkout-btn{
+   text-align: center;
+   margin-top: 1rem;
+}
+
+.shopping-cart .checkout-btn a{
+   display: inline-block;
+   width: auto;
+}
+
+.shopping-cart .checkout-btn a.disabled{
+   pointer-events: none;
+   opacity: .5;
+   user-select: none;
+   background-color: var(--red);
+}
+.delete-btn{
+   margin-top: 0;
+   display: block;
+   width: 100%;
+   text-align: center;
+   background-color: var(--red);
+   color:var(--white);
+   font-size: 1.7rem;
+   padding:1.2rem 3rem;
+   border-radius: .5rem;
+   cursor: pointer;
+   margin-top: 1rem;
+}
+.delete-btn:hover{
+   background-color: var(--black);
+}
+.checkout-btn{
+   margin-top: 0;
+   text-align: center;
+   background-color: var(--blue);
+   color:var(--white);
+   font-size: 1.7rem;
+   padding:1.2rem 3rem;
+   border-radius: .5rem;
+   cursor: pointer;
+   margin-top: 1rem;
+   display: inline-block;
+   width: auto;
+}
+.checkout-btn:hover{
+   background-color: var(--black);
+}
+/*Chekint*/
+
+.clear-btn{
+   margin-top: 0;
+   text-align: center;
+   background-color: var(--red);
+   color:var(--white);
+   font-size: 1.7rem;
+   padding:1.2rem 3rem;
+   border-radius: .5rem;
+   cursor: pointer;
+   margin-top: 1rem;
+   display: inline-block;
+   width: auto;
+}
+.clear-btn:hover{
+   background-color: var(--black);
+}
